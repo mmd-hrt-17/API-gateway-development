@@ -1,3 +1,4 @@
+
 apisix:
   node_listen: 9080
   enable_admin: true
@@ -25,3 +26,6 @@ deployment:
 plugins:
   - limit-count
   - request-id
+  - proxy-rewrite
+
+
